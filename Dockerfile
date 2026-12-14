@@ -1,4 +1,4 @@
-FROM wetransform/hale-cli:7.0.0
+FROM wetransform/hale-cli:7.0.1
 
 # add build info - see hooks/build and http://label-schema.org/
 # ARG BUILD_DATE
